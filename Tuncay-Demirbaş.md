@@ -4,6 +4,7 @@ Sayfa Linki : [http://itucsdb1608.mybluemix.net/profile](http://itucsdb1608.mybl
 ayrıca bu profil üzerinden arkadaş olarak ekleyebilir, ve o kullanıcının fotoğrafını, hakkındaki
 diğer bilgilerine erişebilir. 
 * Paylaştığı herhangi bir şeyi görebilir, o kullanıcıya mesaj gönderebilir.
+* Ayrıca Klasik bir CV görüntüsü de elde edilmiş olunuyor., böylelikle mevcut BeeLink üzerinde bulunan iş başvurularına, başvurabilir. ya da en çok görüntülenen profillerden kendi sıralamasına bakabilir kullanıcı
 
 ![](http://image.prntscr.com/image/98fd74b91ab3411daf7cc44533c45f5c.png)
 
