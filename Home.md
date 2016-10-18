@@ -8,10 +8,10 @@ Arayüz için bootstrap ve javascript kütüphaneleri kullanılmıştır. Web uy
 http://itucsdb1608.mybluemix.net üzerinde gerçeklenmektedir.
 
 
-Proje Üyeleri
+**Proje Üyeleri**
 
-150130085- Tuncay Demirbaş
-150130028- Mert Arı
-150130037- Emre Köse
-150130021- Hayati Enes Basat
-150130048 - Furkan Artunç
+* 150130085- Tuncay Demirbaş
+* 150130028- Mert Arı
+* 150130037- Emre Köse
+* 150130021- Hayati Enes Basat
+* 150130048 - Furkan Artunç
