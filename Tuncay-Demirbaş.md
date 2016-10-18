@@ -1,3 +1,5 @@
+Sayfa Linki : [http://itucsdb1608.mybluemix.net/profile](http://itucsdb1608.mybluemix.net/profile)
+
 * Kullanıcı, diğer kullanıcının profillerini ziyaret edebilir; 
 ayrıca bu profil üzerinden arkadaş olarak ekleyebilir, ve o kullanıcının fotoğrafını, hakkındaki
 diğer bilgilerine erişebilir. 
@@ -13,4 +15,11 @@ diğer bilgilerine erişebilir.
 
 ![](http://image.prntscr.com/image/cb95af5ceffc4da09f69a975f09c8adc.png)
 
- henüz database bağlantısı olmadığı için veriler manuel olarak girilmiştir.
+** henüz database bağlantısı olmadığı için veriler manuel olarak girilmiştir.**
+
+* Ayrıca Profil Sayfasının sol üst köşesinde bulunan bildirim çubuğuna tıkladığımızda da gerekli kullanıcı etkileşim yolları gözükmektedir.
+Arkadaş ekle, Gelen mesajlar, Bildirimler
+* Eğer bildirim varsa bildirim ikonu içi dolu olacaktır, şayet hiç bildirim yoksa içi boş olacaktır.
+
+![](http://image.prntscr.com/image/ab7e7caba7004730befcd314d73433ee.png)
+![](http://image.prntscr.com/image/8ba38fe45dd042489570af1703867a8c.png)
