@@ -6,7 +6,7 @@ Dizayn css üzerinden yapılmaktadır.
 ![](http://image.prntscr.com/image/017df6ea67c146d99d68dabad10dcdd9.png)
 
 
-Ayrıca, [Login](http://itucsdb1608.mybluemix.net/signin)
+Ayrıca, [Sign In](http://itucsdb1608.mybluemix.net/signin)
 daha önceden siteye üye olan kullanıcı bu sayfa üzerinden kullanıcı adını ve
 parolasını girerek site üzerinde profiline girip erişebilir ve daha sonra
 kullancı profili yetkisi dahilinde işlemler yapabilir.Veritabanı olmadığı için 
