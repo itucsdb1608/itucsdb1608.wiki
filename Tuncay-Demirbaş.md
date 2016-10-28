@@ -24,3 +24,9 @@ Arkadaş ekle, Gelen mesajlar, Bildirimler
 
 ![](http://image.prntscr.com/image/ab7e7caba7004730befcd314d73433ee.png)
 ![](http://image.prntscr.com/image/8ba38fe45dd042489570af1703867a8c.png)
+
+* Kullanıcıların profillerindeki bilgilerini girebileceği düzenleyebileceği silebileceği yönetim paneli sayfasının tasarımı ve kodlanması vb. sayfaların yapılması yönetim panelinde.
+
+1. **Link : [http://itucsdb1608.mybluemix.net/admin/kisisel](http://itucsdb1608.mybluemix.net/admin/kisisel)**
+
+![](http://image.prntscr.com/image/a5cc4379a16f48f3b584659636e93203.png)
