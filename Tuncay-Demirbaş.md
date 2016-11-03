@@ -1,4 +1,38 @@
-Sayfa Linki : [http://itucsdb1608.mybluemix.net/profile](http://itucsdb1608.mybluemix.net/profile)
+## Proje Ara Aşama 4
+### Basit ekleme-silme-güncelleme-seçme işlemleri
+
+* Sayfa Linki : [http://itucsdb1608.mybluemix.net/profile](http://itucsdb1608.mybluemix.net/profile)
+
+Profil sayfasında bulunan Bloglama kısmıyla ilgili veritabanı işlemleri yaptım. Kullanıcı yönetim panelinden Blog Ekler, ve bu eklediği blog yazısı kullanıcının profil sayfasında gözükür.
+
+![](http://image.prntscr.com/image/2fb58f50747d4421aaccf61064740271.png)
+
+Profil sayfasının aşağısında bulunan bloglama kısmında kullanıcı Blog Ekle linkine bastığında, yönetim paneline gider.
+ya da kullanıcı direk aşağıdaki linke basarakta ekleme güncelleme silme işlemlerini yönetebilir.
+
+1. **Link : [http://itucsdb1608.mybluemix.net/admin/blog](http://itucsdb1608.mybluemix.net/admin/blog)**
+
+![](http://image.prntscr.com/image/bf61cc4952864f8eb587307f22e9e49f.png)
+
+**Kullanıcı Bloglama sayfasında ilgili bloğun en sağ kısmında bulunan ayarlar simgesine tıkladığında karşısına düzenle ve sil butonları çıkacaktır. burda ilgili linke tıkladıktan sonra ;**
+**Silmek ya da güncellemek istediği bloğun ID numarası girmesi yeterlidir. gerekli işlemler yapılır.**
+
+![](http://image.prntscr.com/image/fb0db360f5fa446fbaede56a06158211.png)
+
+Veritabanı ile ilgili kodlama yaptığım .py dosyaları sırasıyla şunlardır, zaten commit listesinden de gözüküyor.
+
+1. **connect_db.py** (4 temel işlem için database işlemleri için postgresql komutlarının yazılması)
+2. **page_handlers.py** (gerekli html sayfalarının oluşturulup database ile ilişkilendirilmesi)
+3. **profile.py** (bloglama veritabanı tablosunun tanıtılması)
+4. **server.py** (bloglama için oluşturduğum 'profile' değişkenin tanımlanması)
+
+Bu da kendi profil sayfam için oluşturduğum database işlemleri ile ilgili kodların bir kısmı ile ilgili ScrenShoot
+
+![](http://image.prntscr.com/image/b1490bc0ecf3486f82cdc147218124de.png)
+
+
+
+## Önceki Aşamalar (Genel Bilgilendirme)
 
 * Kullanıcı, diğer kullanıcının profillerini ziyaret edebilir; 
 ayrıca bu profil üzerinden arkadaş olarak ekleyebilir, ve o kullanıcının fotoğrafını, hakkındaki
