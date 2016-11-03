@@ -1,3 +1,15 @@
+# Milestone 4 Screenshots
+
+![](http://image.prntscr.com/image/8da47897afbc413b94e2c79e3ef37d9e.png)
+
+![](http://image.prntscr.com/image/ec73b15bbcb24c6a8c6bc0781345d3ba.png)
+
+![](http://image.prntscr.com/image/bc0341aa26f543829b14b24728378588.png)
+
+![](http://image.prntscr.com/image/206772b03fad4bca84e83f87cd2f67bc.png)
+
+![](http://image.prntscr.com/image/c7e196fcb90441ef9c71bb3397015cc2.png)
+
 İlk olarak [Home Page](http://itucsdb1608.mybluemix.net/) ele alınırsa; kullanıcının siteye girdiği zaman ilk karşılaşacağı sayfadır. Bu sayfa üzerinden site hakkında bilgi alma, kaydolma veya giriş yapma sayfasına yönlenebilir.
 Dizayn css üzerinden yapılmaktadır.
 ![](http://image.prntscr.com/image/017df6ea67c146d99d68dabad10dcdd9.png)
