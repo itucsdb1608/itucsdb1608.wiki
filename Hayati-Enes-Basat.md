@@ -46,14 +46,15 @@ update_user() fonksiyonu ile siteden girilen verileri veritabanının güncellen
 ![](http://image.prntscr.com/image/32db034561d44ea7a6099c9606fb7869.png)
 
 **Site Kodları**
+
 [Update Sayfası](https://github.com/itucsdb1608/itucsdb1608/blob/master/templates/update.html)
-http://image.prntscr.com/image/8819223cc1864b1a8892b2c7bb5fb9fd.png
+![](http://image.prntscr.com/image/8819223cc1864b1a8892b2c7bb5fb9fd.png)
 
 [Remove Sayfası](https://github.com/itucsdb1608/itucsdb1608/blob/master/templates/remove.html)
-http://image.prntscr.com/image/762e7912aad046fbb4b74e789fec886f.png
+![](http://image.prntscr.com/image/762e7912aad046fbb4b74e789fec886f.png)
 
 [Giriş Yap Sayfası](https://github.com/itucsdb1608/itucsdb1608/blob/master/templates/girisyap.html)
-http://image.prntscr.com/image/8ec94d42602f458ea5c8f3d1aae8f680.png
+![](http://image.prntscr.com/image/8ec94d42602f458ea5c8f3d1aae8f680.png)
 
 # Milestone 1 Ekran Görüntüsü
 
