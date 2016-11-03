@@ -32,13 +32,14 @@ veritabanı güncellenmiştir. remove_from_login() fonksiyonu ile kullanıcı ad
 kayıt veritabanından silinmiştir. 
 ![](http://image.prntscr.com/image/f29ce74cde3b42149eb52d571bbb48a5.png)
 
+![](http://image.prntscr.com/image/e1da3a46460c45ca94713dc46be357f0.png)
+
+**page_handlers.py**
+
 GET, POST methodları yardımı ile; sign_up() fonksiyonu siteden girilen veriyi veritabanına
 aktarmakta; aboutus() fonksiyonu veritabanındaki verileri siteye yansıtmakta; remove_user() fonksiyonu
 siteden girilen kullanıcı adı parametresi ile veritabanından kayıt silimesine yardımcı olmakta;
 update_user() fonksiyonu ile siteden girilen verileri veritabanının güncellenmesine yardımcı olmaktadır.
-![](http://image.prntscr.com/image/e1da3a46460c45ca94713dc46be357f0.png)
-
-**page_handlers.py**
 
 ![](http://image.prntscr.com/image/b8709c761d414e5cacb935ab2a713ec5.png)
 
