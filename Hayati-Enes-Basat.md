@@ -16,132 +16,16 @@
 
 # Milestone 4 Kodlar
 
-`class Person:
-    def __init__(self, name, surname, email, username, password):
-        self.name = name
-        self.surname = surname
-        self.email = email
-        self.username = username
-        self.password = password
+**connect_db.py**
+![](http://image.prntscr.com/image/f29ce74cde3b42149eb52d571bbb48a5.png)
 
-def create_login():
-    try:
-        db = dbapi2.connect(connect())
-        cursor = db.cursor()
-        cursor.execute("DROP TABLE IF EXISTS LOGIN")
-        operate = """CREATE TABLE IF NOT EXISTS LOGIN(
-                        name VARCHAR(16),
-                        surname VARCHAR(20),
-                        email VARCHAR(30),
-                        user_name VARCHAR(32) PRIMARY KEY,
-                        password VARCHAR(32)
-                  )"""
-        cursor.execute(operate)
-        db.commit()
-        db.close()
+![](http://image.prntscr.com/image/e1da3a46460c45ca94713dc46be357f0.png)
 
-    except dbapi2.DatabaseError as err:
-        print("Error is %s." % err)
+**page_handlers.py**
 
-def add_to_login(n_person):
-    try:
-        db = dbapi2.connect(connect())
-        cursor = db.cursor()
-        operate = """INSERT INTO LOGIN(name, surname, email, user_name, password)
-                     VALUES (%s,%s,%s,%s,%s)
-                  """
-        cursor.execute(operate,(n_person.name, n_person.surname, n_person.email,
-                                n_person.username, n_person.password))
-        db.commit()
-        db.close()
+![](http://image.prntscr.com/image/b8709c761d414e5cacb935ab2a713ec5.png)
 
-    except dbapi2.DatabaseError as err:
-        print("Error is %s." % err)
-
-def records_from_login():
-    try:
-        db = dbapi2.connect(connect())
-        cursor = db.cursor()
-        cursor.execute("""SELECT * FROM LOGIN""")
-        records = cursor.fetchall()
-        db.commit()
-        db.close()
-        return records
-
-    except dbapi2.DatabaseError as err:
-        print("Error is %s." % err)
-
-def update_to_login(username, u_person):
-    try:
-        db = dbapi2.connect(connect())
-        cursor = db.cursor()
-        operate = """ UPDATE LOGIN SET name = %s, surname = %s,
-                    email = %s, password = %s WHERE
-                    user_name = %s
-                    """
-        cursor.execute(operate,(u_person.name, u_person.surname, u_person.email,
-                                u_person.password, username))
-        db.commit()
-        db.close()
-    except dbapi2.DatabaseError as err:
-        print("Error is %s." % err)
-
-def remove_from_login(username):
-    try:
-        db = dbapi2.connect(connect())
-        cursor = db.cursor()
-        operate = """DELETE FROM LOGIN WHERE user_name = %s"""
-        cursor.execute(operate, (username,))
-
-        db.commit()
-        db.close()
-    except dbapi2.DatabaseError as err:
-        print("Error is %s." % err)`
-
-`@site.route('/signup', methods=['GET','POST'])
-def sign_up():
-    if request.method == 'GET':
-        return render_template('giris.html')
-    else:
-        name = request.form['name']
-        surname = request.form['surname']
-        email = request.form['email']
-        username = request.form['username']
-        password = request.form['password']
-        newRecord = Person(name, surname, email, username, password)
-        add_to_login(newRecord)
-    return render_template('home.html')
-
-@site.route('/aboutus')
-def aboutus():
-    records = records_from_login()
-    return render_template('about.html', records = records)
-
-@site.route('/user/remove', methods=['GET', 'POST'])
-def remove_user():
-    if request.method == 'GET':
-        return render_template('remove.html')
-    else:
-        username = request.form['username']
-        remove_from_login(username)
-        records = records_from_login()
-        return render_template('about.html', records = records)
-
-@site.route('/user/update', methods=['GET', 'POST'])
-def update_user():
-    if request.method == 'GET':
-        return render_template('update.html')
-    else:
-        username = request.form['username']
-        name = request.form['name']
-        surname = request.form['surname']
-        email = request.form['email']
-        password = request.form['password']
-        updateRecord = Person(name, surname, email, username, password)
-        update_to_login(username, updateRecord)
-        records = records_from_login()
-        return render_template('about.html', records = records)
-`
+![](http://image.prntscr.com/image/32db034561d44ea7a6099c9606fb7869.png)
 
 # Milestone 1 Ekran Görüntüsü
 
