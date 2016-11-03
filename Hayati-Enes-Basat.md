@@ -1,24 +1,41 @@
 # Milestone 4 Ekran Görüntüsü
 
+[Burada](http://itucsdb1608.mybluemix.net/signup), kullanıcı bilgilerini girdikten sonra kaydol butonuna basarak,
+INSERT INTO fonksiyonu ile veri tabanına bilgileri kaydedilir.
 ![](http://image.prntscr.com/image/8da47897afbc413b94e2c79e3ef37d9e.png)
 
+[Burada](http://itucsdb1608.mybluemix.net/aboutus), SELECT fonksiyonu ile veritabanından alınan kayıt
+bilgileri burada sergilenir.
 ![](http://image.prntscr.com/image/ec73b15bbcb24c6a8c6bc0781345d3ba.png)
 
+Site veritabanına birkaç kullanıcı daha eklenir.
 ![](http://image.prntscr.com/image/bc0341aa26f543829b14b24728378588.png)
 
+[Burada](http://itucsdb1608.mybluemix.net/user/update), kullanıcı bilgilerini kullanıcı adı
+aracılığı ile yeni bilgilerini güncelleyerek UPDATE fonksiyonu ile veri tabanı güncellenir.
 ![](http://image.prntscr.com/image/206772b03fad4bca84e83f87cd2f67bc.png)
-
 ![](http://image.prntscr.com/image/c7e196fcb90441ef9c71bb3397015cc2.png)
 
+[Burada](http://itucsdb1608.mybluemix.net/user/remove), kullanıcı bilgilerini kullanıcı
+adı aracılığı ile bilgilerini silebilir ve DELETE fonksiyonu ile bilgiler veritabanından silinir.
 ![](http://image.prntscr.com/image/82d80ca942d041cda8cbe062cdaaf220.png)
-
 ![](http://image.prntscr.com/image/6743ae32ed894d709a707bbb2922241a.png)
 
 # Milestone 4 Kodlar
 
 **connect_db.py**
+
+Burada, kişi eklemek ve kişiye ait bilgileri kolayca elde etmek için Person sınıfı oluşturulmuştur.
+create_login() fonksiyonu ile tablo oluşturulmuş; add_to_login() fonksiyonu ile yeni kayıt eklenmiştir.
+records_from_login() fonksiyonu ile veritabanından veriler alınmış; update_to_login() fonksiyonu ile
+veritabanı güncellenmiştir. remove_from_login() fonksiyonu ile kullanıcı adı parametresi ile
+kayıt veritabanından silinmiştir. 
 ![](http://image.prntscr.com/image/f29ce74cde3b42149eb52d571bbb48a5.png)
 
+GET, POST methodları yardımı ile; sign_up() fonksiyonu siteden girilen veriyi veritabanına
+aktarmakta; aboutus() fonksiyonu veritabanındaki verileri siteye yansıtmakta; remove_user() fonksiyonu
+siteden girilen kullanıcı adı parametresi ile veritabanından kayıt silimesine yardımcı olmakta;
+update_user() fonksiyonu ile siteden girilen verileri veritabanına güncellemekte yardımcı olmaktadır.
 ![](http://image.prntscr.com/image/e1da3a46460c45ca94713dc46be357f0.png)
 
 **page_handlers.py**
