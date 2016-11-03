@@ -35,7 +35,7 @@ kayıt veritabanından silinmiştir.
 GET, POST methodları yardımı ile; sign_up() fonksiyonu siteden girilen veriyi veritabanına
 aktarmakta; aboutus() fonksiyonu veritabanındaki verileri siteye yansıtmakta; remove_user() fonksiyonu
 siteden girilen kullanıcı adı parametresi ile veritabanından kayıt silimesine yardımcı olmakta;
-update_user() fonksiyonu ile siteden girilen verileri veritabanına güncellemekte yardımcı olmaktadır.
+update_user() fonksiyonu ile siteden girilen verileri veritabanının güncellenmesine yardımcı olmaktadır.
 ![](http://image.prntscr.com/image/e1da3a46460c45ca94713dc46be357f0.png)
 
 **page_handlers.py**
