@@ -10,6 +10,8 @@
 
 ![](http://image.prntscr.com/image/c7e196fcb90441ef9c71bb3397015cc2.png)
 
+![](http://image.prntscr.com/image/82d80ca942d041cda8cbe062cdaaf220.png)
+
 İlk olarak [Home Page](http://itucsdb1608.mybluemix.net/) ele alınırsa; kullanıcının siteye girdiği zaman ilk karşılaşacağı sayfadır. Bu sayfa üzerinden site hakkında bilgi alma, kaydolma veya giriş yapma sayfasına yönlenebilir.
 Dizayn css üzerinden yapılmaktadır.
 ![](http://image.prntscr.com/image/017df6ea67c146d99d68dabad10dcdd9.png)
