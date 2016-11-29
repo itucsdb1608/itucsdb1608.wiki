@@ -22,3 +22,15 @@ Delete and update messages:
 ![](https://cloud.githubusercontent.com/assets/14649905/19952035/be70319c-a16a-11e6-80a5-2d7a058be90c.png)
 ![](https://cloud.githubusercontent.com/assets/14649905/19952038/be7881c6-a16a-11e6-9659-da7ab3b227eb.png)
 ![](https://cloud.githubusercontent.com/assets/14649905/19952037/be76f3c4-a16a-11e6-8e0e-ae06955fdc4f.png)
+# Milestone 5 Screenshots
+Initialization function for message table is updated and new user table added to connect messages and users. Unfortunately, my friend who should handle users table has not finished his work;therefore, I opened a user table to connect to messages.
+![](https://cloud.githubusercontent.com/assets/14649905/20703467/63f91bf6-b624-11e6-8e77-f3896977daa3.png)
+A function to get users from user table is added:
+![](https://cloud.githubusercontent.com/assets/14649905/20703464/63ed88cc-b624-11e6-987e-d7037f265eb3.png)
+For the below methods if a given user name is not in the users table , message won't be added to messages table because user name is a foreign key.I gave two default users in this table(user1,user2). In here it supposed that I have a users table and opened sessions for users in this table then add the message with respect to these users;however, sessions were not handled by responsible person so it is not a improved solution.
+Messages added to database:
+![](https://cloud.githubusercontent.com/assets/14649905/20703465/63f4018e-b624-11e6-8487-34128e564bd9.png)
+Users in users table:
+![](https://cloud.githubusercontent.com/assets/14649905/20703468/6442e466-b624-11e6-8a03-e80126633255.png)
+Updated page handlers:
+![](https://cloud.githubusercontent.com/assets/14649905/20703466/63f4184a-b624-11e6-954c-a5f015c19cc1.png)
