@@ -1,3 +1,12 @@
+## Proje Ara Aşama 5
+### Foreign Key ile ekleme-silme-güncelleme-seçme işlemleri
+
+1. **Link : [http://itucsdb1608.mybluemix.net/admin/blog](http://itucsdb1608.mybluemix.net/admin/blog)**
+
+Yönetici panelinde bulunan Profl Bloglama kısmıyla ilgili foreign key veritabanı işlemleri yaptım. Kullanıcı yönetim panelinden Blog Ekler, ve bu eklediği blog yazısı kullanıcının profil sayfasında gözükür.
+
+![](http://image.prntscr.com/image/28df445dcf3d403e956e691547234784.png)
+
 ## Proje Ara Aşama 4
 ### Basit ekleme-silme-güncelleme-seçme işlemleri
 
