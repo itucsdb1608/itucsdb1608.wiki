@@ -4,6 +4,8 @@
 1. **Link : [http://itucsdb1608.mybluemix.net/admin/blog](http://itucsdb1608.mybluemix.net/admin/blog)**
 
 Yönetici panelinde bulunan Profl Bloglama kısmıyla ilgili foreign key veritabanı işlemleri yaptım. Kullanıcı yönetim panelinden Blog Ekler, ve bu eklediği blog yazısı kullanıcının profil sayfasında gözükür.
+işlemler senkronize bir şekilde gerçekleşir, LOGIN tablosu ile PROFILE tablosu arasında.
+işlemler LOGIN tablosunda alınan user_name 'e göre yapılır.
 
 ![](http://image.prntscr.com/image/28df445dcf3d403e956e691547234784.png)
 
@@ -17,6 +19,8 @@ Session olayı eklendi, ve kullanıcı giriş yaptığı andan itibaren ,
 
  session['name'] = username olarak hafızaya alıyor. ve sadece giriş yapan kullanıcı kendi adıyla paylaşım yapabiliyor,
 ve ekstaradan kullanıcı adı girmesine gerek yok.
+Ve ayrıca kullanıcı **Link : [http://itucsdb1608.mybluemix.net/admin/blog](http://itucsdb1608.mybluemix.net/admin/blog)** sayfasında iken en üst sağda bulunan kullanıcı adına tıkladığında sonra Çıkış yapa tıkladığında session(name)'si boşaltılacak. ve çıkış yapmış olacak.
+
 
 ![](http://image.prntscr.com/image/4aa6d7e0d0b3424fb834326cf4ccdefe.png)
 
