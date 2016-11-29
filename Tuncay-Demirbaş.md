@@ -39,6 +39,12 @@ Ayrıntılı Yönetim paneli Profil Blog sayfası açıklama
 
 ![](http://image.prntscr.com/image/93926a6607254dd7805b023e2708819a.png)
 
+
+ve son olarak eklenen Bloglar kullanıcın profil sayfasında Bloglama kısmında gözükür..
+
+![](http://image.prntscr.com/image/aef32434d5454052a96fb9fb214d8531.png)
+
+
 ## Proje Ara Aşama 4
 ### Basit ekleme-silme-güncelleme-seçme işlemleri
 
