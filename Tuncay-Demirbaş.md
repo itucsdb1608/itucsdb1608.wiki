@@ -18,6 +18,8 @@ Session olayı eklendi, ve kullanıcı giriş yaptığı andan itibaren ,
  session['name'] = username olarak hafızaya alıyor. ve sadece giriş yapan kullanıcı kendi adıyla paylaşım yapabiliyor,
 ve ekstaradan kullanıcı adı girmesine gerek yok.
 
+![](http://image.prntscr.com/image/4aa6d7e0d0b3424fb834326cf4ccdefe.png)
+
 ## Proje Ara Aşama 4
 ### Basit ekleme-silme-güncelleme-seçme işlemleri
 
