@@ -48,6 +48,8 @@ fonksiyonları oluşturuldu.
 
 İlk başta sitenin görünümü
 ![](http://image.prntscr.com/image/ac5ec6680c694c0486517b33205035fe.png)
+Kullanıcılar arası mesajlaşma kısmını girilebilmesi için başta http://itucsdb1608.mybluemix.net/pmgiris sayfasına gelinmelidir. Daha sonra yukarıdaki fotoğrafta görüldüğü gibi user giriş kısmına mert@ girilerek mesaj yollanabilir. 
+
 ![](http://image.prntscr.com/image/05131dcf476e46cc9d89074516f2fe00.png)
 ![](http://image.prntscr.com/image/aca8ed02ebbd45d59b9fd92a28e8fcd6.png)
 
