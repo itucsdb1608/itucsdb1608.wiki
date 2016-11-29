@@ -4,8 +4,8 @@
 1. **Link : [http://itucsdb1608.mybluemix.net/admin/blog](http://itucsdb1608.mybluemix.net/admin/blog)**
 
 Yönetici panelinde bulunan Profl Bloglama kısmıyla ilgili foreign key veritabanı işlemleri yaptım. Kullanıcı yönetim panelinden Blog Ekler, ve bu eklediği blog yazısı kullanıcının profil sayfasında gözükür.
-işlemler senkronize bir şekilde gerçekleşir, LOGIN tablosu ile PROFILE tablosu arasında.
-işlemler LOGIN tablosunda alınan user_name 'e göre yapılır.
+**işlemler senkronize bir şekilde gerçekleşir, LOGIN tablosu ile PROFILE tablosu arasında.**
+**işlemler LOGIN tablosunda alınan user_name 'e göre yapılır.**
 
 ![](http://image.prntscr.com/image/28df445dcf3d403e956e691547234784.png)
 
@@ -15,14 +15,18 @@ Kullanıcı ilgili blog yazısına güncelle dediğin artık Blog_id girmeden di
 
 Aynı şekilde silme işlemi içinde, kulanıcı sil butonuna bastığında ilgili kayıdın ID numarasını girmeden direk ilgili kayıt silinecektir.
 
-Session olayı eklendi, ve kullanıcı giriş yaptığı andan itibaren ,
+_Session olayı eklendi, ve kullanıcı giriş yaptığı andan itibaren ,_
 
- session['name'] = username olarak hafızaya alıyor. ve sadece giriş yapan kullanıcı kendi adıyla paylaşım yapabiliyor,
+**** session['name'] = username**** olarak hafızaya alıyor. ve sadece giriş yapan kullanıcı kendi adıyla paylaşım yapabiliyor,
 ve ekstaradan kullanıcı adı girmesine gerek yok.
-Ve ayrıca kullanıcı **Link : [http://itucsdb1608.mybluemix.net/admin/blog](http://itucsdb1608.mybluemix.net/admin/blog)** sayfasında iken en üst sağda bulunan kullanıcı adına tıkladığında sonra Çıkış yapa tıkladığında session(name)'si boşaltılacak. ve çıkış yapmış olacak.
-
 
 ![](http://image.prntscr.com/image/4aa6d7e0d0b3424fb834326cf4ccdefe.png)
+
+Ve ayrıca kullanıcı **Link : [http://itucsdb1608.mybluemix.net/admin/blog](http://itucsdb1608.mybluemix.net/admin/blog)** sayfasında iken en üst sağda bulunan kullanıcı adına tıkladığında sonra Çıkış yapa tıkladığında session(name)'si boşaltılacak. ve çıkış yapmış olacak.
+
+Ayrıntılı Yönetim paneli Profil Blog sayfası açıklama
+
+![](http://image.prntscr.com/image/93926a6607254dd7805b023e2708819a.png)
 
 ## Proje Ara Aşama 4
 ### Basit ekleme-silme-güncelleme-seçme işlemleri
