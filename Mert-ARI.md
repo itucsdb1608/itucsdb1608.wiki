@@ -44,3 +44,23 @@ fonksiyonları oluşturuldu.
 ![](http://image.prntscr.com/image/94de740440c3425889377d2552cc7935.png)
 
 
+## Ara Aşama 5
+
+İlk başta sitenin görünümü
+![](http://image.prntscr.com/image/ac5ec6680c694c0486517b33205035fe.png)
+![](http://image.prntscr.com/image/05131dcf476e46cc9d89074516f2fe00.png)
+![](http://image.prntscr.com/image/aca8ed02ebbd45d59b9fd92a28e8fcd6.png)
+
+page_handlers.py'teki fonksiyonlar
+
+![](http://image.prntscr.com/image/0dd9b06a20e84ecca61537441797b61a.png)
+![](http://image.prntscr.com/image/973a6e33bd544aa7a065000820be5813.png)
+
+connected_db.py'deki fonksiyonlar
+
+![](http://image.prntscr.com/image/4ad8abde6c134617b1716a593a617435.png)
+![](http://image.prntscr.com/image/cb4d1e06612648e9b09e172a59dbbe71.png)
+![](http://image.prntscr.com/image/118bafe5723a4734974d923535219898.png)
+
+mesajgirisi.html olusturuldu bunun kodları 
+![](http://image.prntscr.com/image/4afa987ca8b2412d8347aa63a77a6a74.png)
