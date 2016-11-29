@@ -1,57 +1,31 @@
-# Milestone 4 Ekran Görüntüsü
+# Milestone 5 Ekran Görüntüsü
+[Burada](http://itucsdb1608.mybluemix.net/aboutus), kullanıcılar listelenir, direct olarak update ve delete işlemleri yapılır
+![](http://image.prntscr.com/image/5075bec76e654e868d240ac8461f83aa.png)
 
-[Burada](http://itucsdb1608.mybluemix.net/signup), kullanıcı bilgilerini girdikten sonra kaydol butonuna basarak,
-INSERT INTO fonksiyonu ile veri tabanına bilgileri kaydedilir.
-![](http://image.prntscr.com/image/8da47897afbc413b94e2c79e3ef37d9e.png)
+ve ardından silinir
+![](http://image.prntscr.com/image/3118997ab0f64cbbaa25fce57a6f84bb.png)
 
-[Burada](http://itucsdb1608.mybluemix.net/aboutus), SELECT fonksiyonu ile veritabanından alınan kayıt
-bilgileri burada sergilenir.
-![](http://image.prntscr.com/image/ec73b15bbcb24c6a8c6bc0781345d3ba.png)
+![](http://image.prntscr.com/image/0b5613cb0194402f84a4ea5e2cfcd138.png).
 
-Site veritabanına birkaç kullanıcı daha eklenir.
-![](http://image.prntscr.com/image/bc0341aa26f543829b14b24728378588.png)
+Kullanıcı bilgilerinden giriş yapılır
 
-[Burada](http://itucsdb1608.mybluemix.net/user/update), kullanıcı bilgilerini kullanıcı adı
-aracılığı ile yeni bilgilerini güncelleyerek UPDATE fonksiyonu ile veri tabanı güncellenir.
-![](http://image.prntscr.com/image/206772b03fad4bca84e83f87cd2f67bc.png)
-![](http://image.prntscr.com/image/c7e196fcb90441ef9c71bb3397015cc2.png)
+![](http://image.prntscr.com/image/c866ecc49fcb4661baf8c1cdf93b7531.png)
+![](http://image.prntscr.com/image/b5f35cdd833d4e6fb43ba888b4a55a9e.png)
+Parametreler doğruysa siteye yönlendirilir,
 
-[Burada](http://itucsdb1608.mybluemix.net/user/remove), kullanıcı bilgilerini kullanıcı
-adı aracılığı ile bilgilerini silebilir ve DELETE fonksiyonu ile bilgiler veritabanından silinir.
-![](http://image.prntscr.com/image/82d80ca942d041cda8cbe062cdaaf220.png)
-![](http://image.prntscr.com/image/6743ae32ed894d709a707bbb2922241a.png)
+Yanlışsa alert verilir ve
+![](http://image.prntscr.com/image/56eea3dd061842c1bb697e1bab1ce44a.png)
+error sayfasına yönlendirilir.
 
-# Milestone 4 Kodlar
+![](http://image.prntscr.com/image/9ea0ee0af4a845c9b709f87408e501bf.png)
 
-**connect_db.py**
 
-Burada, kişi eklemek ve kişiye ait bilgileri kolayca elde etmek için Person sınıfı oluşturulmuştur.
-create_login() fonksiyonu ile tablo oluşturulmuş; add_to_login() fonksiyonu ile yeni kayıt eklenmiştir.
-records_from_login() fonksiyonu ile veritabanından veriler alınmış; update_to_login() fonksiyonu ile
-veritabanı güncellenmiştir. remove_from_login() fonksiyonu ile kullanıcı adı parametresi ile
-kayıt veritabanından silinmiştir. 
-![](http://image.prntscr.com/image/f29ce74cde3b42149eb52d571bbb48a5.png)
+![](http://image.prntscr.com/image/2d33d2d2b8b94e13a85cba9bba6bcbee.png)
 
-![](http://image.prntscr.com/image/e1da3a46460c45ca94713dc46be357f0.png)
+![](http://image.prntscr.com/image/d3d8d0077cb44b9b906b5ffe5284d554.png)
 
-**page_handlers.py**
+![](http://image.prntscr.com/image/9c98259805024e75a4682e6f3b4a92aa.png)
 
-GET, POST methodları yardımı ile; sign_up() fonksiyonu siteden girilen veriyi veritabanına
-aktarmakta; aboutus() fonksiyonu veritabanındaki verileri siteye yansıtmakta; remove_user() fonksiyonu
-siteden girilen kullanıcı adı parametresi ile veritabanından kayıt silimesine yardımcı olmakta;
-update_user() fonksiyonu ile siteden girilen verileri veritabanının güncellenmesine yardımcı olmaktadır.
+![](http://image.prntscr.com/image/2ec36d33b6e140e68337f608e7dba2d8.png)
 
-![](http://image.prntscr.com/image/b8709c761d414e5cacb935ab2a713ec5.png)
-
-![](http://image.prntscr.com/image/32db034561d44ea7a6099c9606fb7869.png)
-
-**Site Kodları**
-
-[Update Sayfası](https://github.com/itucsdb1608/itucsdb1608/blob/master/templates/update.html)
-![](http://image.prntscr.com/image/8819223cc1864b1a8892b2c7bb5fb9fd.png)
-
-[Remove Sayfası](https://github.com/itucsdb1608/itucsdb1608/blob/master/templates/remove.html)
-![](http://image.prntscr.com/image/762e7912aad046fbb4b74e789fec886f.png)
-
-[Giriş Yap Sayfası](https://github.com/itucsdb1608/itucsdb1608/blob/master/templates/girisyap.html)
-![](http://image.prntscr.com/image/8ec94d42602f458ea5c8f3d1aae8f680.png)
+![](http://image.prntscr.com/image/34cbe4d6e2a04acbaeb8ec3792d579ba.png)
