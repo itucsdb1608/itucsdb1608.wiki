@@ -29,6 +29,10 @@ ve ekstaradan kullanıcı adı girmesine gerek yok.
 
 ![](http://image.prntscr.com/image/4aa6d7e0d0b3424fb834326cf4ccdefe.png)
 
+
+### **uygun görsel elemanlarını da kullandım ve şöyle yaptım kendim;**
+### **Kullanıcı giriş yapar, giriş yapan kişinin session ile LOGIN tablosunda user_name'i alınır. ve alınan bu user_name foreign key ile bağlı olduğu PROFILE tablosunun kayıt ekleme işleminde direk kullanıcıya kullanıcı adınızı girin demeden eklenir, profesyonel olarak.**
+
 Ve ayrıca kullanıcı **Link : [http://itucsdb1608.mybluemix.net/admin/blog](http://itucsdb1608.mybluemix.net/admin/blog)** sayfasında iken en üst sağda bulunan kullanıcı adına tıkladığında sonra Çıkış yapa tıkladığında session(name)'si boşaltılacak. ve çıkış yapmış olacak.
 
 Ayrıntılı Yönetim paneli Profil Blog sayfası açıklama
