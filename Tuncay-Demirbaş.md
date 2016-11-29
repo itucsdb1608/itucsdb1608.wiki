@@ -9,6 +9,9 @@ Yönetici panelinde bulunan Profl Bloglama kısmıyla ilgili foreign key veritab
 
 ![](http://image.prntscr.com/image/b1da59d8853242e79a0981c13fbd4473.png)
 
+Kullanıcı ilgili blog yazısına güncelle dediğin artık Blog_id girmeden direk otomatik olarak algılanıp URL kısmına yazılacak ve ilgili kayıt update edilecek. dolayısıyla, user_name foreign key olarak LOGIN tablosundan alınmıştı.
+
+Aynı şekilde silme işlemi içinde, kulanıcı sil butonuna bastığında ilgili kayıdın ID numarasını girmeden direk ilgili kayıt silinecektir.
 
 ## Proje Ara Aşama 4
 ### Basit ekleme-silme-güncelleme-seçme işlemleri
