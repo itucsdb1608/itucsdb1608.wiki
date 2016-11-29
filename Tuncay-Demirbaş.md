@@ -7,11 +7,18 @@ Yönetici panelinde bulunan Profl Bloglama kısmıyla ilgili foreign key veritab
 **işlemler senkronize bir şekilde gerçekleşir, LOGIN tablosu ile PROFILE tablosu arasında.**
 **işlemler LOGIN tablosunda alınan user_name 'e göre yapılır.**
 
+Eğer ki manuel olarak kullanıcı adının girildiğini düşünürsek;
+kullanıcı adı LOGIN tablosunda yoksa ve biz olmayan bir kullanıcı adı ile ekleme yaparsak,
+HATA verecektir, ve ekleme işlemi gerçekleşmeyecek. çünkü conflict var, senkronize olduklarından dolayı.
+işlemin gerçekleşmemesi gerekir.
+
 ![](http://image.prntscr.com/image/28df445dcf3d403e956e691547234784.png)
 
 ![](http://image.prntscr.com/image/b1da59d8853242e79a0981c13fbd4473.png)
 
 Kullanıcı ilgili blog yazısına güncelle dediğin artık Blog_id girmeden direk otomatik olarak algılanıp URL kısmına yazılacak ve ilgili kayıt update edilecek. dolayısıyla, user_name foreign key olarak LOGIN tablosundan alınmıştı.
+
+![](http://image.prntscr.com/image/7433002367ce4c30a104b90ef3d5f8ea.png)
 
 Aynı şekilde silme işlemi içinde, kulanıcı sil butonuna bastığında ilgili kayıdın ID numarasını girmeden direk ilgili kayıt silinecektir.
 
