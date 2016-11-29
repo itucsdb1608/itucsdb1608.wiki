@@ -7,6 +7,9 @@ Yönetici panelinde bulunan Profl Bloglama kısmıyla ilgili foreign key veritab
 
 ![](http://image.prntscr.com/image/28df445dcf3d403e956e691547234784.png)
 
+![](http://image.prntscr.com/image/b1da59d8853242e79a0981c13fbd4473.png)
+
+
 ## Proje Ara Aşama 4
 ### Basit ekleme-silme-güncelleme-seçme işlemleri
 
@@ -15,8 +18,6 @@ Yönetici panelinde bulunan Profl Bloglama kısmıyla ilgili foreign key veritab
 Profil sayfasında bulunan Bloglama kısmıyla ilgili veritabanı işlemleri yaptım. Kullanıcı yönetim panelinden Blog Ekler, ve bu eklediği blog yazısı kullanıcının profil sayfasında gözükür.
 
 ![](http://image.prntscr.com/image/2fb58f50747d4421aaccf61064740271.png)
-
-![](http://image.prntscr.com/image/b1da59d8853242e79a0981c13fbd4473.png)
 
 Profil sayfasının aşağısında bulunan bloglama kısmında kullanıcı Blog Ekle linkine bastığında, yönetim paneline gider.
 ya da kullanıcı direk aşağıdaki linke basarakta ekleme güncelleme silme işlemlerini yönetebilir.
