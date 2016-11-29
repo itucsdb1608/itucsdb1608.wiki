@@ -16,6 +16,18 @@ işlemin gerçekleşmemesi gerekir.
 
 ![](http://image.prntscr.com/image/b1da59d8853242e79a0981c13fbd4473.png)
 
+
+LOGIN tablosuyla ilişkili Foreign Key tanımlandı
+benim tanımladığım PROFILE tablosuyla LOGIN tablosu ilişkilendirildi.
+buna bağlı olarak Ekleme, silme, seçme ve güncelleme işlemleri yapılarak
+yeniden düzenlendi. ON DELETE CASCADE ve ON UPDATE CASCADE komutları ile
+Foreign Key için tablolar arası senkronizasyon sağlandı.
+Session ve buna bağlı işlemler eklendi ve giriş yapan kullanıcı doğrudan
+kendi adına işlemler yapacak. ve tüm bu veritabanı işlemlerine bağlı
+olarak html sayfaları düzenlendi. Test edilip doğru çalıştığı
+gözlemlendi.
+
+
 Kullanıcı ilgili blog yazısına güncelle dediğin artık Blog_id girmeden direk otomatik olarak algılanıp URL kısmına yazılacak ve ilgili kayıt update edilecek. dolayısıyla, user_name foreign key olarak LOGIN tablosundan alınmıştı.
 
 ![](http://image.prntscr.com/image/7433002367ce4c30a104b90ef3d5f8ea.png)
