@@ -13,6 +13,11 @@ Kullanıcı ilgili blog yazısına güncelle dediğin artık Blog_id girmeden di
 
 Aynı şekilde silme işlemi içinde, kulanıcı sil butonuna bastığında ilgili kayıdın ID numarasını girmeden direk ilgili kayıt silinecektir.
 
+Session olayı eklendi, ve kullanıcı giriş yaptığı andan itibaren ,
+
+ session['name'] = username olarak hafızaya alıyor. ve sadece giriş yapan kullanıcı kendi adıyla paylaşım yapabiliyor,
+ve ekstaradan kullanıcı adı girmesine gerek yok.
+
 ## Proje Ara Aşama 4
 ### Basit ekleme-silme-güncelleme-seçme işlemleri
 
