@@ -34,3 +34,19 @@ Users in users table:
 ![](https://cloud.githubusercontent.com/assets/14649905/20703468/6442e466-b624-11e6-8a03-e80126633255.png)
 Updated page handlers:
 ![](https://cloud.githubusercontent.com/assets/14649905/20703466/63f4184a-b624-11e6-954c-a5f015c19cc1.png)
+Delete a message:
+![](https://cloud.githubusercontent.com/assets/14649905/20773844/68d4996e-b75c-11e6-8ee4-877174720f51.png)
+Deleted:
+![](https://cloud.githubusercontent.com/assets/14649905/20773841/68c9e8a2-b75c-11e6-87fd-726f7ebf10e2.png)
+Update a message:
+![](https://cloud.githubusercontent.com/assets/14649905/20773845/68df20a0-b75c-11e6-8983-4affb1dfd390.png)
+Update page:
+![](https://cloud.githubusercontent.com/assets/14649905/20773846/68ed009e-b75c-11e6-815a-fe8cdcd7e872.png)
+Updated:
+![](https://cloud.githubusercontent.com/assets/14649905/20773847/6902f78c-b75c-11e6-8416-07ba5a9f919a.png)
+Try to add message with username not in table(without user1 and user2):
+It won't change anything on user interface and not add message to table 
+![](https://cloud.githubusercontent.com/assets/14649905/20773836/6885b006-b75c-11e6-885d-321ca02bc03f.png) 
+Add a message owned by a valid user:
+![](https://cloud.githubusercontent.com/assets/14649905/20773837/68995ca0-b75c-11e6-914f-32738da094fe.png)
+![](https://cloud.githubusercontent.com/assets/14649905/20773838/68a3ae62-b75c-11e6-9c0b-6f6d189fd69c.png)
