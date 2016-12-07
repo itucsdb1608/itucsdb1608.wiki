@@ -41,3 +41,6 @@ page_handlers.py daki fonksiyonlar
 ![](https://cloud.githubusercontent.com/assets/22478485/20710257/1f0f9d08-b642-11e6-94e7-2f3eed1aef3a.PNG)
 ![](https://cloud.githubusercontent.com/assets/22478485/20710258/1f4a2c84-b642-11e6-84f3-ed94c78013b2.PNG)
 
+yapılan bölümün linki:
+[http://itucsdb1608.mybluemix.net/un](http://itucsdb1608.mybluemix.net/un)
+
