@@ -1,3 +1,8 @@
+Tüm işlemler administrator sayfasında yapılmaktadır ve
+kullanıcı girişinden admin girişi yapılmaktadır.
+Kullanıcı Adı: admin
+Parola: admin123
+
 # Milestone 5 Ekran Görüntüsü
 [Burada](http://itucsdb1608.mybluemix.net/aboutus), kullanıcılar listelenir, direct olarak update ve delete işlemleri yapılır
 ![](http://image.prntscr.com/image/5075bec76e654e868d240ac8461f83aa.png)
