@@ -20,5 +20,5 @@ Giriş yaptıktan sonra da karşısına 4 sayfa çıkacaktır şuan aktif olan
 * 150130805- Tuncay Demirbaş
 * 150130028- Mert Arı
 * 150130037- Emre Köse
-* 150130021- Hayati Enes Basat
+* 150130021- H. Enes Basat
 * 150130048 - Furkan Artunç
